@@ -8,4 +8,4 @@
 
 ## Exercícios de Estatística Aplicada
 
-> ⏳ **Em breve:** Os exercícios serão adicionados nessa seção ao final do semestre.
+> Exercícios realizados em Python.
