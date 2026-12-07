@@ -30,7 +30,6 @@ Para manter o repositório limpo e funcional, o projeto foi organizado nas segui
 
 Nesta pasta ficam reunidas as resoluções dos exercícios propostos nas aulas do **Prof. Luciano Galdino**, organizadas por conteúdo e acompanhadas de scripts funcionais em Python.
 
-> ⏳ **Status:** Os exercícios serão publicados ao final do semestre.
 
 ---
 
